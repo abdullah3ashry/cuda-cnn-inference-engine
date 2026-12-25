@@ -2,7 +2,7 @@
 
 > **From-Scratch CNN Inference Engine in C++ & CUDA with Nsight Profiling**
 
-An end-to-end convolutional neural network (CNN) inference engine built from scratch in Modern C++17 and CUDA C++ (`sm_120`, NVIDIA Blackwell) with **zero high-level C++ deep-learning frameworks** (no cuDNN, cuBLAS, TensorRT, or LibTorch). Includes PyTorch training/Conv+BN fusion/export, a golden-verified CPU reference, baseline and 3x progressively optimized CUDA kernels, NVIDIA Nsight Systems profiling, benchmark plots, and a full technical report ([REPORT.pdf](REPORT.pdf) | [REPORT.docx](REPORT.docx) | [REPORT.md](REPORT.md)).
+An end-to-end convolutional neural network (CNN) inference engine built from scratch in Modern C++17 and CUDA C++ (`sm_120`, NVIDIA Blackwell) with **zero high-level C++ deep-learning frameworks** (no cuDNN, cuBLAS, TensorRT, or LibTorch). Includes PyTorch training/Conv+BN fusion/export, a golden-verified CPU reference, baseline and 3x progressively optimized CUDA kernels, NVIDIA Nsight Systems profiling, and benchmark plots.
 
 ---
 
@@ -27,7 +27,7 @@ An end-to-end convolutional neural network (CNN) inference engine built from scr
 - [x] **Phase 3:** Baseline CUDA C++ kernels for LeNet-5 & CPU/GPU numerical validation
 - [x] **Phase 4:** Second CNN architecture (Simplified VGG-11 on CIFAR-10) + parameter/FLOPs analysis
 - [x] **Phase 5:** CUDA optimizations (shared-memory tiling, 3D block/grid tuning + fused ReLU, pinned/async reduced transfers)
-- [x] **Phase 6:** Nsight Systems profiling, benchmark charts, and technical report ([REPORT.md](REPORT.md))
+- [x] **Phase 6:** Nsight Systems profiling, benchmark analysis, and performance charts
 
 ---
 
@@ -36,8 +36,6 @@ An end-to-end convolutional neural network (CNN) inference engine built from scr
 ```text
 ├── build.bat                              # One-command MSVC + nvcc (sm_120) build script
 ├── CMakeLists.txt                         # CMake build definition (lenet5_cpu & cnn_cuda)
-├── REPORT.md / REPORT.pdf / REPORT.docx   # Full technical report (Tasks 1–4 & Nsight analysis)
-├── PROGRESS.md                            # Session log & completed milestones
 ├── include/
 │   ├── tensor.hpp                         # Contiguous NCHW float32 Tensor & 1D/2D/4D indexing
 │   ├── binary_io.hpp                      # CNNW, MNST, CF10 binary loaders & batch slicer
@@ -56,7 +54,7 @@ An end-to-end convolutional neural network (CNN) inference engine built from scr
 └── results/
     ├── benchmarks/                        # benchmark_summary.csv & occupancy_metrics.csv
     ├── nsight/                            # nsys stats logs, SQLite CSVs & captures/*.nsys-rep
-    └── plots/                             # fig1..fig5 PNG figures embedded in REPORT.md
+    └── plots/                             # fig1..fig5 300-DPI benchmark & profiling charts
 ```
 
 ---

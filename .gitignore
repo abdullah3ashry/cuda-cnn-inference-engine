@@ -32,3 +32,10 @@ weights/*.bin
 *.sqlite
 results/nsight/raw/
 !results/nsight/captures/*.nsys-rep
+
+# Local technical reports & session progress notes
+REPORT.md
+REPORT.pdf
+REPORT.docx
+PROGRESS.md
+scripts/export_report_docx_pdf.py
