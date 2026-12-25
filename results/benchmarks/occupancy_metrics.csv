@@ -1,0 +1,17 @@
+device,sm_count,kernel_name,block_threads,regs_per_thread,static_smem_bytes,active_blocks_per_sm,active_warps_per_sm,max_warps_per_sm,theoretical_occupancy_pct
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,conv2d_baseline_kernel,256,36,0,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,relu_baseline_kernel,256,10,0,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,maxpool2d_baseline_kernel,256,44,0,5,40,48,83.33
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,linear_baseline_kernel,256,34,0,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,argmax_baseline_kernel,64,39,0,24,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,conv2d_tiled_16x16_k3,256,40,10656,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,conv2d_tiled_16x16_k5,256,40,13600,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,linear_tiled_16x16_kernel,256,40,2112,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,conv2d_tuned_3d_8x8x4_k3_relu,256,40,4352,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,conv2d_tuned_3d_4x4x16_k3_relu,256,40,5760,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,conv2d_tuned_3d_8x8x4_k5_relu,256,40,7808,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,conv2d_tuned_3d_16x8x2_k5_relu,256,44,9280,5,40,48,83.33
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,maxpool2d_tuned_1d_kernel,256,42,0,5,40,48,83.33
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,linear_warp_vec_kernel_relu,128,33,0,12,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,linear_tuned_reg2x2_kernel_relu,256,40,4224,6,48,48,100.00
+"NVIDIA GeForce RTX 5050 Laptop GPU",20,argmax_tuned_kernel,128,22,0,12,48,48,100.00

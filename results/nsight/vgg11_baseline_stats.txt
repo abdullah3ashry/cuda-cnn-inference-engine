@@ -1,0 +1,167 @@
+WARNING: CPU context switches trace requires administrative privileges, disabling.
+Collecting data...
+Generating 'C:\Users\user\AppData\Local\Temp\nsys-user\nsys-report-4b22.qdstrm'
+
+[1/6] [0%                          ] vgg11_baseline.nsys-rep
+[1/6] [0%                          ] vgg11_baseline.nsys-rep
+[1/6] [1%                          ] vgg11_baseline.nsys-rep
+[1/6] [2%                          ] vgg11_baseline.nsys-rep
+[1/6] [5%                          ] vgg11_baseline.nsys-rep
+[1/6] [==19%                       ] vgg11_baseline.nsys-rep
+[1/6] [==20%                       ] vgg11_baseline.nsys-rep
+[1/6] [======================92%   ] vgg11_baseline.nsys-rep
+[1/6] [=======================96%  ] vgg11_baseline.nsys-rep
+[1/6] [========================98% ] vgg11_baseline.nsys-rep
+[1/6] [========================100%] vgg11_baseline.nsys-rep
+[1/6] [========================100%] vgg11_baseline.nsys-rep
+
+[2/6] [0%                          ] vgg11_baseline.sqlite
+[2/6] [1%                          ] vgg11_baseline.sqlite
+[2/6] [2%                          ] vgg11_baseline.sqlite
+[2/6] [3%                          ] vgg11_baseline.sqlite
+[2/6] [4%                          ] vgg11_baseline.sqlite
+[2/6] [5%                          ] vgg11_baseline.sqlite
+[2/6] [6%                          ] vgg11_baseline.sqlite
+[2/6] [7%                          ] vgg11_baseline.sqlite
+[2/6] [8%                          ] vgg11_baseline.sqlite
+[2/6] [9%                          ] vgg11_baseline.sqlite
+[2/6] [10%                         ] vgg11_baseline.sqlite
+[2/6] [11%                         ] vgg11_baseline.sqlite
+[2/6] [12%                         ] vgg11_baseline.sqlite
+[2/6] [13%                         ] vgg11_baseline.sqlite
+[2/6] [14%                         ] vgg11_baseline.sqlite
+[2/6] [=15%                        ] vgg11_baseline.sqlite
+[2/6] [=16%                        ] vgg11_baseline.sqlite
+[2/6] [=17%                        ] vgg11_baseline.sqlite
+[2/6] [==18%                       ] vgg11_baseline.sqlite
+[2/6] [==19%                       ] vgg11_baseline.sqlite
+[2/6] [==20%                       ] vgg11_baseline.sqlite
+[2/6] [==21%                       ] vgg11_baseline.sqlite
+[2/6] [===22%                      ] vgg11_baseline.sqlite
+[2/6] [===23%                      ] vgg11_baseline.sqlite
+[2/6] [===24%                      ] vgg11_baseline.sqlite
+[2/6] [====25%                     ] vgg11_baseline.sqlite
+[2/6] [====26%                     ] vgg11_baseline.sqlite
+[2/6] [====27%                     ] vgg11_baseline.sqlite
+[2/6] [====28%                     ] vgg11_baseline.sqlite
+[2/6] [=====29%                    ] vgg11_baseline.sqlite
+[2/6] [=====30%                    ] vgg11_baseline.sqlite
+[2/6] [=====31%                    ] vgg11_baseline.sqlite
+[2/6] [=====32%                    ] vgg11_baseline.sqlite
+[2/6] [======33%                   ] vgg11_baseline.sqlite
+[2/6] [======34%                   ] vgg11_baseline.sqlite
+[2/6] [======35%                   ] vgg11_baseline.sqlite
+[2/6] [=======36%                  ] vgg11_baseline.sqlite
+[2/6] [=======37%                  ] vgg11_baseline.sqlite
+[2/6] [=======38%                  ] vgg11_baseline.sqlite
+[2/6] [=======39%                  ] vgg11_baseline.sqlite
+[2/6] [========40%                 ] vgg11_baseline.sqlite
+[2/6] [========41%                 ] vgg11_baseline.sqlite
+[2/6] [========42%                 ] vgg11_baseline.sqlite
+[2/6] [=========43%                ] vgg11_baseline.sqlite
+[2/6] [=========44%                ] vgg11_baseline.sqlite
+[2/6] [=========45%                ] vgg11_baseline.sqlite
+[2/6] [=========46%                ] vgg11_baseline.sqlite
+[2/6] [==========47%               ] vgg11_baseline.sqlite
+[2/6] [==========48%               ] vgg11_baseline.sqlite
+[2/6] [==========49%               ] vgg11_baseline.sqlite
+[2/6] [===========50%              ] vgg11_baseline.sqlite
+[2/6] [===========51%              ] vgg11_baseline.sqlite
+[2/6] [===========52%              ] vgg11_baseline.sqlite
+[2/6] [===========53%              ] vgg11_baseline.sqlite
+[2/6] [============54%             ] vgg11_baseline.sqlite
+[2/6] [============55%             ] vgg11_baseline.sqlite
+[2/6] [============56%             ] vgg11_baseline.sqlite
+[2/6] [============57%             ] vgg11_baseline.sqlite
+[2/6] [=============58%            ] vgg11_baseline.sqlite
+[2/6] [=============59%            ] vgg11_baseline.sqlite
+[2/6] [=============60%            ] vgg11_baseline.sqlite
+[2/6] [==============61%           ] vgg11_baseline.sqlite
+[2/6] [==============62%           ] vgg11_baseline.sqlite
+[2/6] [==============63%           ] vgg11_baseline.sqlite
+[2/6] [==============64%           ] vgg11_baseline.sqlite
+[2/6] [===============65%          ] vgg11_baseline.sqlite
+[2/6] [===============66%          ] vgg11_baseline.sqlite
+[2/6] [===============67%          ] vgg11_baseline.sqlite
+[2/6] [================68%         ] vgg11_baseline.sqlite
+[2/6] [================69%         ] vgg11_baseline.sqlite
+[2/6] [================70%         ] vgg11_baseline.sqlite
+[2/6] [================71%         ] vgg11_baseline.sqlite
+[2/6] [=================72%        ] vgg11_baseline.sqlite
+[2/6] [=================73%        ] vgg11_baseline.sqlite
+[2/6] [=================74%        ] vgg11_baseline.sqlite
+[2/6] [==================75%       ] vgg11_baseline.sqlite
+[2/6] [==================76%       ] vgg11_baseline.sqlite
+[2/6] [==================77%       ] vgg11_baseline.sqlite
+[2/6] [==================78%       ] vgg11_baseline.sqlite
+[2/6] [===================79%      ] vgg11_baseline.sqlite
+[2/6] [===================80%      ] vgg11_baseline.sqlite
+[2/6] [===================81%      ] vgg11_baseline.sqlite
+[2/6] [===================82%      ] vgg11_baseline.sqlite
+[2/6] [====================83%     ] vgg11_baseline.sqlite
+[2/6] [====================84%     ] vgg11_baseline.sqlite
+[2/6] [====================85%     ] vgg11_baseline.sqlite
+[2/6] [=====================86%    ] vgg11_baseline.sqlite
+[2/6] [=====================87%    ] vgg11_baseline.sqlite
+[2/6] [=====================88%    ] vgg11_baseline.sqlite
+[2/6] [=====================89%    ] vgg11_baseline.sqlite
+[2/6] [======================90%   ] vgg11_baseline.sqlite
+[2/6] [======================91%   ] vgg11_baseline.sqlite
+[2/6] [======================92%   ] vgg11_baseline.sqlite
+[2/6] [=======================93%  ] vgg11_baseline.sqlite
+[2/6] [=======================94%  ] vgg11_baseline.sqlite
+[2/6] [=======================95%  ] vgg11_baseline.sqlite
+[2/6] [=======================96%  ] vgg11_baseline.sqlite
+[2/6] [========================97% ] vgg11_baseline.sqlite
+[2/6] [========================98% ] vgg11_baseline.sqlite
+[2/6] [========================99% ] vgg11_baseline.sqlite
+[2/6] [========================100%] vgg11_baseline.sqlite
+[2/6] [========================100%] vgg11_baseline.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Name          
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  -----------------------
+     75.9        287169388         70  4102419.8    63039.0      4543  18900203    7494543.1  cudaMemcpy             
+     22.5         85110316         27  3152233.9     2358.0      1674  84860614   16329597.2  cudaMalloc             
+      1.0          3669944        416     8822.0     4851.0      3534    521676      26487.8  cudaLaunchKernel       
+      0.3          1074207          1  1074207.0  1074207.0   1074207   1074207          0.0  cuLibraryLoadData      
+      0.2           689595         27    25540.6     1602.0      1070    287720      64174.9  cudaFree               
+      0.1           318830         32     9963.4     9220.5      4768     46037       7284.0  cudaEventRecord        
+      0.1           280519          1   280519.0   280519.0    280519    280519          0.0  cuLibraryUnload        
+      0.0            64383        416      154.8      100.0        79      4218        250.1  cuKernelGetName        
+      0.0            27644         32      863.9      346.0       259      8310       1689.9  cudaEventCreate        
+      0.0            15168          2     7584.0     7584.0      5490      9678       2961.4  cudaDeviceSynchronize  
+      0.0            12253         32      382.9      223.5       215      2862        510.4  cudaEventDestroy       
+      0.0            10068          1    10068.0    10068.0     10068     10068          0.0  cuModuleGetLoadingMode 
+      0.0             4139          1     4139.0     4139.0      4139      4139          0.0  cuCtxSynchronize       
+      0.0             3941          5      788.2      483.0       383      1959        665.4  cuLibraryGetKernel     
+      0.0             1843          1     1843.0     1843.0      1843      1843          0.0  cudaGetDeviceProperties
+      0.0              250          1      250.0      250.0       250       250          0.0  cuDeviceGetLuid        
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+     98.1        278533281        128  2176041.3  2422803.5    120127   5118886    1309735.4  cnn::<unnamed>::conv2d_baseline_kernel(const float *, const float *, const float *, float *, int, i…
+      0.8          2260787         48    47099.7    28000.0      5376    118239      44311.4  cnn::<unnamed>::linear_baseline_kernel(const float *, const float *, const float *, float *, int, i…
+      0.7          1982968         64    30983.9    31312.0     16128     47648      11044.7  cnn::<unnamed>::maxpool2d_baseline_kernel(const float *, float *, int, int, int, int, int, int, int…
+      0.4          1093945        160     6837.2     5503.5       512     22080       6115.7  cnn::<unnamed>::relu_baseline_kernel(const float *, float *, int)                                   
+      0.0             9984         16      624.0      608.0       608       736         33.0  cnn::<unnamed>::argmax_baseline_kernel(const float *, int *, int, int)                              
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     94.4           684316     38   18008.3   21167.5       192     45568      16017.0  [CUDA memcpy Host-to-Device]
+      5.6            40320     32    1260.0    1280.0      1088      1728        136.4  [CUDA memcpy Device-to-Host]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     15.553     38     0.409     0.557     0.000     0.786        0.367  [CUDA memcpy Host-to-Device]
+      0.045     32     0.001     0.001     0.000     0.003        0.001  [CUDA memcpy Device-to-Host]
+
+Generated:
+	D:\Advanced Computer Architechture\CNN CUDA Assignment\results\nsight\raw\vgg11_baseline.nsys-rep
+	D:\Advanced Computer Architechture\CNN CUDA Assignment\results\nsight\raw\vgg11_baseline.sqlite

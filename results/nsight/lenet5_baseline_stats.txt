@@ -1,0 +1,167 @@
+WARNING: CPU context switches trace requires administrative privileges, disabling.
+Collecting data...
+Generating 'C:\Users\user\AppData\Local\Temp\nsys-user\nsys-report-4a99.qdstrm'
+
+[1/6] [0%                          ] lenet5_baseline.nsys-rep
+[1/6] [0%                          ] lenet5_baseline.nsys-rep
+[1/6] [1%                          ] lenet5_baseline.nsys-rep
+[1/6] [2%                          ] lenet5_baseline.nsys-rep
+[1/6] [5%                          ] lenet5_baseline.nsys-rep
+[1/6] [==19%                       ] lenet5_baseline.nsys-rep
+[1/6] [==20%                       ] lenet5_baseline.nsys-rep
+[1/6] [======================92%   ] lenet5_baseline.nsys-rep
+[1/6] [=======================96%  ] lenet5_baseline.nsys-rep
+[1/6] [========================98% ] lenet5_baseline.nsys-rep
+[1/6] [========================100%] lenet5_baseline.nsys-rep
+[1/6] [========================100%] lenet5_baseline.nsys-rep
+
+[2/6] [0%                          ] lenet5_baseline.sqlite
+[2/6] [1%                          ] lenet5_baseline.sqlite
+[2/6] [2%                          ] lenet5_baseline.sqlite
+[2/6] [3%                          ] lenet5_baseline.sqlite
+[2/6] [4%                          ] lenet5_baseline.sqlite
+[2/6] [5%                          ] lenet5_baseline.sqlite
+[2/6] [6%                          ] lenet5_baseline.sqlite
+[2/6] [7%                          ] lenet5_baseline.sqlite
+[2/6] [8%                          ] lenet5_baseline.sqlite
+[2/6] [9%                          ] lenet5_baseline.sqlite
+[2/6] [10%                         ] lenet5_baseline.sqlite
+[2/6] [11%                         ] lenet5_baseline.sqlite
+[2/6] [12%                         ] lenet5_baseline.sqlite
+[2/6] [13%                         ] lenet5_baseline.sqlite
+[2/6] [14%                         ] lenet5_baseline.sqlite
+[2/6] [=15%                        ] lenet5_baseline.sqlite
+[2/6] [=16%                        ] lenet5_baseline.sqlite
+[2/6] [=17%                        ] lenet5_baseline.sqlite
+[2/6] [==18%                       ] lenet5_baseline.sqlite
+[2/6] [==19%                       ] lenet5_baseline.sqlite
+[2/6] [==20%                       ] lenet5_baseline.sqlite
+[2/6] [==21%                       ] lenet5_baseline.sqlite
+[2/6] [===22%                      ] lenet5_baseline.sqlite
+[2/6] [===23%                      ] lenet5_baseline.sqlite
+[2/6] [===24%                      ] lenet5_baseline.sqlite
+[2/6] [====25%                     ] lenet5_baseline.sqlite
+[2/6] [====26%                     ] lenet5_baseline.sqlite
+[2/6] [====27%                     ] lenet5_baseline.sqlite
+[2/6] [====28%                     ] lenet5_baseline.sqlite
+[2/6] [=====29%                    ] lenet5_baseline.sqlite
+[2/6] [=====30%                    ] lenet5_baseline.sqlite
+[2/6] [=====31%                    ] lenet5_baseline.sqlite
+[2/6] [=====32%                    ] lenet5_baseline.sqlite
+[2/6] [======33%                   ] lenet5_baseline.sqlite
+[2/6] [======34%                   ] lenet5_baseline.sqlite
+[2/6] [======35%                   ] lenet5_baseline.sqlite
+[2/6] [=======36%                  ] lenet5_baseline.sqlite
+[2/6] [=======37%                  ] lenet5_baseline.sqlite
+[2/6] [=======38%                  ] lenet5_baseline.sqlite
+[2/6] [=======39%                  ] lenet5_baseline.sqlite
+[2/6] [========40%                 ] lenet5_baseline.sqlite
+[2/6] [========41%                 ] lenet5_baseline.sqlite
+[2/6] [========42%                 ] lenet5_baseline.sqlite
+[2/6] [=========43%                ] lenet5_baseline.sqlite
+[2/6] [=========44%                ] lenet5_baseline.sqlite
+[2/6] [=========45%                ] lenet5_baseline.sqlite
+[2/6] [=========46%                ] lenet5_baseline.sqlite
+[2/6] [==========47%               ] lenet5_baseline.sqlite
+[2/6] [==========48%               ] lenet5_baseline.sqlite
+[2/6] [==========49%               ] lenet5_baseline.sqlite
+[2/6] [===========50%              ] lenet5_baseline.sqlite
+[2/6] [===========51%              ] lenet5_baseline.sqlite
+[2/6] [===========52%              ] lenet5_baseline.sqlite
+[2/6] [===========53%              ] lenet5_baseline.sqlite
+[2/6] [============54%             ] lenet5_baseline.sqlite
+[2/6] [============55%             ] lenet5_baseline.sqlite
+[2/6] [============56%             ] lenet5_baseline.sqlite
+[2/6] [============57%             ] lenet5_baseline.sqlite
+[2/6] [=============58%            ] lenet5_baseline.sqlite
+[2/6] [=============59%            ] lenet5_baseline.sqlite
+[2/6] [=============60%            ] lenet5_baseline.sqlite
+[2/6] [==============61%           ] lenet5_baseline.sqlite
+[2/6] [==============62%           ] lenet5_baseline.sqlite
+[2/6] [==============63%           ] lenet5_baseline.sqlite
+[2/6] [==============64%           ] lenet5_baseline.sqlite
+[2/6] [===============65%          ] lenet5_baseline.sqlite
+[2/6] [===============66%          ] lenet5_baseline.sqlite
+[2/6] [===============67%          ] lenet5_baseline.sqlite
+[2/6] [================68%         ] lenet5_baseline.sqlite
+[2/6] [================69%         ] lenet5_baseline.sqlite
+[2/6] [================70%         ] lenet5_baseline.sqlite
+[2/6] [================71%         ] lenet5_baseline.sqlite
+[2/6] [=================72%        ] lenet5_baseline.sqlite
+[2/6] [=================73%        ] lenet5_baseline.sqlite
+[2/6] [=================74%        ] lenet5_baseline.sqlite
+[2/6] [==================75%       ] lenet5_baseline.sqlite
+[2/6] [==================76%       ] lenet5_baseline.sqlite
+[2/6] [==================77%       ] lenet5_baseline.sqlite
+[2/6] [==================78%       ] lenet5_baseline.sqlite
+[2/6] [===================79%      ] lenet5_baseline.sqlite
+[2/6] [===================80%      ] lenet5_baseline.sqlite
+[2/6] [===================81%      ] lenet5_baseline.sqlite
+[2/6] [===================82%      ] lenet5_baseline.sqlite
+[2/6] [====================83%     ] lenet5_baseline.sqlite
+[2/6] [====================84%     ] lenet5_baseline.sqlite
+[2/6] [====================85%     ] lenet5_baseline.sqlite
+[2/6] [=====================86%    ] lenet5_baseline.sqlite
+[2/6] [=====================87%    ] lenet5_baseline.sqlite
+[2/6] [=====================88%    ] lenet5_baseline.sqlite
+[2/6] [=====================89%    ] lenet5_baseline.sqlite
+[2/6] [======================90%   ] lenet5_baseline.sqlite
+[2/6] [======================91%   ] lenet5_baseline.sqlite
+[2/6] [======================92%   ] lenet5_baseline.sqlite
+[2/6] [=======================93%  ] lenet5_baseline.sqlite
+[2/6] [=======================94%  ] lenet5_baseline.sqlite
+[2/6] [=======================95%  ] lenet5_baseline.sqlite
+[2/6] [=======================96%  ] lenet5_baseline.sqlite
+[2/6] [========================97% ] lenet5_baseline.sqlite
+[2/6] [========================98% ] lenet5_baseline.sqlite
+[2/6] [========================99% ] lenet5_baseline.sqlite
+[2/6] [========================100%] lenet5_baseline.sqlite
+[2/6] [========================100%] lenet5_baseline.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls  Avg (ns)   Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Name          
+ --------  ---------------  ---------  ---------  --------  --------  --------  -----------  -----------------------
+     74.6         91551451         15  6103430.1    2801.0      1938  91412096   23599937.8  cudaMalloc             
+     21.5         26357103        130   202746.9   59347.5      4367    603205     251996.2  cudaMemcpy             
+      2.2          2758911        480     5747.7    4110.5      3520    357026      16328.9  cudaLaunchKernel       
+      0.5           645429         80     8067.9    4754.0      3257     46707       8631.5  cudaEventRecord        
+      0.5           639412          1   639412.0  639412.0    639412    639412          0.0  cuLibraryLoadData      
+      0.4           442433         15    29495.5    2527.0      1642    265060      69612.3  cudaFree               
+      0.1           182953          1   182953.0  182953.0    182953    182953          0.0  cuLibraryUnload        
+      0.0            52543        480      109.5      96.0        79      1381         67.6  cuKernelGetName        
+      0.0            49373         80      617.2     291.5       267     11223       1379.8  cudaEventCreate        
+      0.0            22191         80      277.4     223.5       215      2003        230.4  cudaEventDestroy       
+      0.0            14006          2     7003.0    7003.0      5156      8850       2612.1  cudaDeviceSynchronize  
+      0.0             8188          1     8188.0    8188.0      8188      8188          0.0  cuModuleGetLoadingMode 
+      0.0             3885          1     3885.0    3885.0      3885      3885          0.0  cuCtxSynchronize       
+      0.0             3365          5      673.0     416.0       330      1672        567.1  cuLibraryGetKernel     
+      0.0             1719          1     1719.0    1719.0      1719      1719          0.0  cudaGetDeviceProperties
+      0.0              389          1      389.0     389.0       389       389          0.0  cuDeviceGetLuid        
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+     68.9         14323703         80  179046.3  112880.0      7616    261759      81001.7  cnn::<unnamed>::conv2d_baseline_kernel(const float *, const float *, const float *, float *, int, i…
+     20.6          4278626        120   35655.2   15328.0      2336     93312      39218.8  cnn::<unnamed>::linear_baseline_kernel(const float *, const float *, const float *, float *, int, i…
+      7.0          1454871         80   18185.9   12000.0      1184     25824       7165.1  cnn::<unnamed>::maxpool2d_baseline_kernel(const float *, float *, int, int, int, int, int, int, int…
+      3.3           692637        160    4329.0     672.0       480     12224       4685.9  cnn::<unnamed>::relu_baseline_kernel(const float *, float *, int)                                   
+      0.1            25120         40     628.0     640.0       608       704         20.1  cnn::<unnamed>::argmax_baseline_kernel(const float *, int *, int, int)                              
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     92.3          1343958     50   26879.2   33072.0       192     42527      13873.0  [CUDA memcpy Host-to-Device]
+      7.7           112704     80    1408.8    1344.0      1120      2176        220.2  [CUDA memcpy Device-to-Host]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     31.607     50     0.632     0.803     0.000     0.803        0.326  [CUDA memcpy Host-to-Device]
+      0.440     80     0.005     0.001     0.000     0.010        0.005  [CUDA memcpy Device-to-Host]
+
+Generated:
+	D:\Advanced Computer Architechture\CNN CUDA Assignment\results\nsight\raw\lenet5_baseline.nsys-rep
+	D:\Advanced Computer Architechture\CNN CUDA Assignment\results\nsight\raw\lenet5_baseline.sqlite

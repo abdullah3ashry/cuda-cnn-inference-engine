@@ -30,3 +30,5 @@ weights/*.bin
 *.nsys-rep
 *.qdrep
 *.sqlite
+results/nsight/raw/
+!results/nsight/captures/*.nsys-rep

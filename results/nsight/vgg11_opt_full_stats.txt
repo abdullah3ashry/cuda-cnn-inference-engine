@@ -1,0 +1,174 @@
+WARNING: CPU context switches trace requires administrative privileges, disabling.
+Collecting data...
+Generating 'C:\Users\user\AppData\Local\Temp\nsys-user\nsys-report-a52e.qdstrm'
+
+[1/6] [0%                          ] vgg11_opt_full.nsys-rep
+[1/6] [0%                          ] vgg11_opt_full.nsys-rep
+[1/6] [1%                          ] vgg11_opt_full.nsys-rep
+[1/6] [2%                          ] vgg11_opt_full.nsys-rep
+[1/6] [5%                          ] vgg11_opt_full.nsys-rep
+[1/6] [==19%                       ] vgg11_opt_full.nsys-rep
+[1/6] [==20%                       ] vgg11_opt_full.nsys-rep
+[1/6] [======================91%   ] vgg11_opt_full.nsys-rep
+[1/6] [=======================96%  ] vgg11_opt_full.nsys-rep
+[1/6] [========================98% ] vgg11_opt_full.nsys-rep
+[1/6] [========================100%] vgg11_opt_full.nsys-rep
+[1/6] [========================100%] vgg11_opt_full.nsys-rep
+
+[2/6] [0%                          ] vgg11_opt_full.sqlite
+[2/6] [1%                          ] vgg11_opt_full.sqlite
+[2/6] [2%                          ] vgg11_opt_full.sqlite
+[2/6] [3%                          ] vgg11_opt_full.sqlite
+[2/6] [4%                          ] vgg11_opt_full.sqlite
+[2/6] [5%                          ] vgg11_opt_full.sqlite
+[2/6] [6%                          ] vgg11_opt_full.sqlite
+[2/6] [7%                          ] vgg11_opt_full.sqlite
+[2/6] [8%                          ] vgg11_opt_full.sqlite
+[2/6] [9%                          ] vgg11_opt_full.sqlite
+[2/6] [10%                         ] vgg11_opt_full.sqlite
+[2/6] [11%                         ] vgg11_opt_full.sqlite
+[2/6] [12%                         ] vgg11_opt_full.sqlite
+[2/6] [13%                         ] vgg11_opt_full.sqlite
+[2/6] [14%                         ] vgg11_opt_full.sqlite
+[2/6] [=15%                        ] vgg11_opt_full.sqlite
+[2/6] [=16%                        ] vgg11_opt_full.sqlite
+[2/6] [=17%                        ] vgg11_opt_full.sqlite
+[2/6] [==18%                       ] vgg11_opt_full.sqlite
+[2/6] [==19%                       ] vgg11_opt_full.sqlite
+[2/6] [==20%                       ] vgg11_opt_full.sqlite
+[2/6] [==21%                       ] vgg11_opt_full.sqlite
+[2/6] [===22%                      ] vgg11_opt_full.sqlite
+[2/6] [===23%                      ] vgg11_opt_full.sqlite
+[2/6] [===24%                      ] vgg11_opt_full.sqlite
+[2/6] [====25%                     ] vgg11_opt_full.sqlite
+[2/6] [====26%                     ] vgg11_opt_full.sqlite
+[2/6] [====27%                     ] vgg11_opt_full.sqlite
+[2/6] [====28%                     ] vgg11_opt_full.sqlite
+[2/6] [=====29%                    ] vgg11_opt_full.sqlite
+[2/6] [=====30%                    ] vgg11_opt_full.sqlite
+[2/6] [=====31%                    ] vgg11_opt_full.sqlite
+[2/6] [=====32%                    ] vgg11_opt_full.sqlite
+[2/6] [======33%                   ] vgg11_opt_full.sqlite
+[2/6] [======34%                   ] vgg11_opt_full.sqlite
+[2/6] [======35%                   ] vgg11_opt_full.sqlite
+[2/6] [=======36%                  ] vgg11_opt_full.sqlite
+[2/6] [=======37%                  ] vgg11_opt_full.sqlite
+[2/6] [=======38%                  ] vgg11_opt_full.sqlite
+[2/6] [=======39%                  ] vgg11_opt_full.sqlite
+[2/6] [========40%                 ] vgg11_opt_full.sqlite
+[2/6] [========41%                 ] vgg11_opt_full.sqlite
+[2/6] [========42%                 ] vgg11_opt_full.sqlite
+[2/6] [=========43%                ] vgg11_opt_full.sqlite
+[2/6] [=========44%                ] vgg11_opt_full.sqlite
+[2/6] [=========45%                ] vgg11_opt_full.sqlite
+[2/6] [=========46%                ] vgg11_opt_full.sqlite
+[2/6] [==========47%               ] vgg11_opt_full.sqlite
+[2/6] [==========48%               ] vgg11_opt_full.sqlite
+[2/6] [==========49%               ] vgg11_opt_full.sqlite
+[2/6] [===========50%              ] vgg11_opt_full.sqlite
+[2/6] [===========51%              ] vgg11_opt_full.sqlite
+[2/6] [===========52%              ] vgg11_opt_full.sqlite
+[2/6] [===========53%              ] vgg11_opt_full.sqlite
+[2/6] [============54%             ] vgg11_opt_full.sqlite
+[2/6] [============55%             ] vgg11_opt_full.sqlite
+[2/6] [============56%             ] vgg11_opt_full.sqlite
+[2/6] [============57%             ] vgg11_opt_full.sqlite
+[2/6] [=============58%            ] vgg11_opt_full.sqlite
+[2/6] [=============59%            ] vgg11_opt_full.sqlite
+[2/6] [=============60%            ] vgg11_opt_full.sqlite
+[2/6] [==============61%           ] vgg11_opt_full.sqlite
+[2/6] [==============62%           ] vgg11_opt_full.sqlite
+[2/6] [==============63%           ] vgg11_opt_full.sqlite
+[2/6] [==============64%           ] vgg11_opt_full.sqlite
+[2/6] [===============65%          ] vgg11_opt_full.sqlite
+[2/6] [===============66%          ] vgg11_opt_full.sqlite
+[2/6] [===============67%          ] vgg11_opt_full.sqlite
+[2/6] [================68%         ] vgg11_opt_full.sqlite
+[2/6] [================69%         ] vgg11_opt_full.sqlite
+[2/6] [================70%         ] vgg11_opt_full.sqlite
+[2/6] [================71%         ] vgg11_opt_full.sqlite
+[2/6] [=================72%        ] vgg11_opt_full.sqlite
+[2/6] [=================73%        ] vgg11_opt_full.sqlite
+[2/6] [=================74%        ] vgg11_opt_full.sqlite
+[2/6] [==================75%       ] vgg11_opt_full.sqlite
+[2/6] [==================76%       ] vgg11_opt_full.sqlite
+[2/6] [==================77%       ] vgg11_opt_full.sqlite
+[2/6] [==================78%       ] vgg11_opt_full.sqlite
+[2/6] [===================79%      ] vgg11_opt_full.sqlite
+[2/6] [===================80%      ] vgg11_opt_full.sqlite
+[2/6] [===================81%      ] vgg11_opt_full.sqlite
+[2/6] [===================82%      ] vgg11_opt_full.sqlite
+[2/6] [====================83%     ] vgg11_opt_full.sqlite
+[2/6] [====================84%     ] vgg11_opt_full.sqlite
+[2/6] [====================85%     ] vgg11_opt_full.sqlite
+[2/6] [=====================86%    ] vgg11_opt_full.sqlite
+[2/6] [=====================87%    ] vgg11_opt_full.sqlite
+[2/6] [=====================88%    ] vgg11_opt_full.sqlite
+[2/6] [=====================89%    ] vgg11_opt_full.sqlite
+[2/6] [======================90%   ] vgg11_opt_full.sqlite
+[2/6] [======================91%   ] vgg11_opt_full.sqlite
+[2/6] [======================92%   ] vgg11_opt_full.sqlite
+[2/6] [=======================93%  ] vgg11_opt_full.sqlite
+[2/6] [=======================94%  ] vgg11_opt_full.sqlite
+[2/6] [=======================95%  ] vgg11_opt_full.sqlite
+[2/6] [=======================96%  ] vgg11_opt_full.sqlite
+[2/6] [========================97% ] vgg11_opt_full.sqlite
+[2/6] [========================98% ] vgg11_opt_full.sqlite
+[2/6] [========================99% ] vgg11_opt_full.sqlite
+[2/6] [========================100%] vgg11_opt_full.sqlite
+[2/6] [========================100%] vgg11_opt_full.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)    Med (ns)   Min (ns)  Max (ns)  StdDev (ns)            Name           
+ --------  ---------------  ---------  ----------  ----------  --------  --------  -----------  -------------------------
+     47.1         81740359          2  40870179.5  40870179.5   5202944  76537415   50441088.2  cudaStreamSynchronize    
+     46.9         81357355         32   2542417.3      3566.5      1838  80802703   14280900.5  cudaMalloc               
+      1.7          2863364          2   1431682.0   1431682.0    614779   2248585    1155275.3  cudaHostAlloc            
+      1.4          2473391        256      9661.7      5940.5      4110    491185      31053.2  cudaLaunchKernel         
+      0.7          1229560          2    614780.0    614780.0    284690    944870     466817.8  cudaFreeHost             
+      0.7          1160766         22     52762.1     47132.0      7866    148751      33954.4  cudaMemcpy               
+      0.5           947473         32     29608.5      2361.0      1144    142070      52259.0  cudaFree                 
+      0.4           763156          1    763156.0    763156.0    763156    763156          0.0  cuLibraryLoadData        
+      0.2           328610         32     10269.1      7492.5      4998     45575       9762.1  cudaMemcpyAsync          
+      0.2           294034          1    294034.0    294034.0    294034    294034          0.0  cuLibraryUnload          
+      0.1           199531         32      6235.3      5236.0      4436     28441       4174.2  cudaEventRecord          
+      0.0            53186          2     26593.0     26593.0       883     52303      36359.4  cudaStreamCreateWithFlags
+      0.0            34525         32      1078.9       297.5       266     13543       2552.1  cudaEventCreate          
+      0.0            28630        256       111.8       101.0        84      1155         71.4  cuKernelGetName          
+      0.0            11551         32       361.0       226.5       215      2427        453.5  cudaEventDestroy         
+      0.0             9777          1      9777.0      9777.0      9777      9777          0.0  cuModuleGetLoadingMode   
+      0.0             9395          1      9395.0      9395.0      9395      9395          0.0  cudaDeviceSynchronize    
+      0.0             9147          2      4573.5      4573.5       992      8155       5065.0  cudaStreamDestroy        
+      0.0             5956          6       992.7       533.0       253      3501       1242.2  cuLibraryGetKernel       
+      0.0             3900          1      3900.0      3900.0      3900      3900          0.0  cuCtxSynchronize         
+      0.0             1953          1      1953.0      1953.0      1953      1953          0.0  cudaGetDeviceProperties  
+      0.0              355          1       355.0       355.0       355       355          0.0  cuDeviceGetLuid          
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+     86.1         67814977         96  706406.0  616397.0     83967   1185626     376080.8  void cnn::<unnamed>::conv2d_tuned_3d_kernel<(int)8, (int)8, (int)4, (int)8, (int)3, (bool)1>(const …
+     13.0         10214475         32  319202.3  319166.5    316223    321214       1456.0  void cnn::<unnamed>::conv2d_tuned_3d_kernel<(int)4, (int)4, (int)16, (int)8, (int)3, (bool)1>(const…
+      0.4           347679         32   10865.0   12464.0      7071     22272       3867.4  void cnn::<unnamed>::linear_tuned_reg2x2_kernel<(bool)1>(const float *, const float *, const float …
+      0.4           333757         64    5215.0    4464.0      1248     10688       3501.4  cnn::<unnamed>::maxpool2d_tuned_1d_kernel(const float *, float *, int, int, int, int, int, int, int)
+      0.1            58911         16    3681.9    3680.0      3648      3712         18.4  void cnn::<unnamed>::linear_tuned_reg2x2_kernel<(bool)0>(const float *, const float *, const float …
+      0.0             8928         16     558.0     544.0       544       608         20.1  cnn::<unnamed>::argmax_tuned_kernel(const float *, int *, int, int)                                 
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     98.5          1151129     38   30292.9   22832.0       192     69952      29544.7  [CUDA memcpy Host-to-Device]
+      1.5            17824     16    1114.0    1120.0       992      1376        102.7  [CUDA memcpy Device-to-Host]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     15.553     38     0.409     0.557     0.000     0.786        0.367  [CUDA memcpy Host-to-Device]
+      0.004     16     0.000     0.000     0.000     0.000        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	D:\Advanced Computer Architechture\CNN CUDA Assignment\results\nsight\raw\vgg11_opt_full.nsys-rep
+	D:\Advanced Computer Architechture\CNN CUDA Assignment\results\nsight\raw\vgg11_opt_full.sqlite

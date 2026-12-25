@@ -1,0 +1,7 @@
+tag,kernel_union_us,memcpy_union_us,kernel_memcpy_overlap_us,gpu_busy_union_us,overlap_pct_of_memcpy
+lenet5_baseline,20774.957,1456.662,0.0,22231.619,0.0
+lenet5_opt_full,20363.794,1368.474,0.0,21732.268,0.0
+vgg11_baseline,283880.965,724.636,0.0,284605.601,0.0
+vgg11_opt_tiled,273520.752,731.322,0.0,274252.074,0.0
+vgg11_opt_tuned,78594.285,747.198,0.0,79341.483,0.0
+vgg11_opt_full,78778.727,1168.953,0.0,79947.68,0.0

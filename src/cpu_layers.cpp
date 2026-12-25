@@ -7,11 +7,8 @@
 namespace cnn {
 
 // ============================================================================
-// Worked Example: Flatten (N, C, H, W) -> (N, C * H * W)
+// Flatten (N, C, H, W) -> (N, C * H * W)
 // ============================================================================
-// In NCHW row-major layout, for a fixed sample n, all C * H * W floats already
-// sit contiguously in memory in the exact order PyTorch `x.view(N, -1)` uses.
-// So flattening only changes the metadata shape vector—zero data movement!
 Tensor flatten_cpu(const Tensor& input) {
     if (input.ndim() != 4) {
         throw std::invalid_argument("flatten_cpu expects a 4D (N, C, H, W) tensor");
@@ -25,31 +22,23 @@ Tensor flatten_cpu(const Tensor& input) {
 }
 
 // ============================================================================
-// TODO 1: Element-wise ReLU
+// Element-wise ReLU: out[i] = max(0.0f, in[i])
 // ============================================================================
-// Math: out[i] = max(0.0f, input[i]) for every element i in 0 .. input.numel()-1.
-// C++ tip: Notice `0.0f` (float literal) instead of `0.0` (double literal),
-//          because `std::max` requires both arguments to have the exact same type!
-//          `Tensor output(input.shape);` allocates a zero-filled tensor of the
-//          same shape, and `input.data` is a flat `std::vector<float>`.
 Tensor relu_cpu(const Tensor& input) {
     Tensor output(input.shape);
+    const size_t total = input.numel();
+    const float* in_ptr = input.data.data();
+    float* out_ptr = output.data.data();
 
-    // TODO 1: Loop over i = 0 .. input.numel() - 1 and write output.data[i].
-    (void)input;  // Remove once `input` is used
-
+    for (size_t i = 0; i < total; ++i) {
+        out_ptr[i] = std::max(0.0f, in_ptr[i]);
+    }
     return output;
 }
 
 // ============================================================================
-// TODO 2: Row-wise ArgMax
+// Row-wise ArgMax: (N, NumClasses) -> std::vector<int> of length N
 // ============================================================================
-// Input:  logits with shape (N, NumClasses)
-// Output: std::vector<int> of length N, where preds[n] = argmax_c logits(n, c)
-// C++ tip: For each sample n in 0 .. N-1:
-//            float best_val = logits(n, 0);
-//            int best_cls = 0;
-//          Then loop c = 1 .. num_classes - 1; if (logits(n, c) > best_val), update both.
 std::vector<int> argmax_cpu(const Tensor& logits) {
     if (logits.ndim() != 2 || logits.dim(1) <= 0) {
         throw std::invalid_argument("argmax_cpu expects a non-empty 2D (N, NumClasses) tensor");
@@ -58,24 +47,24 @@ std::vector<int> argmax_cpu(const Tensor& logits) {
     const int num_classes = logits.dim(1);
     std::vector<int> preds(static_cast<size_t>(n_batch), 0);
 
-    // TODO 2: Compute argmax for each row n in 0 .. n_batch - 1.
-    (void)num_classes;  // Remove once `num_classes` is used
-
+    for (int n = 0; n < n_batch; ++n) {
+        float best_val = logits(n, 0);
+        int best_cls = 0;
+        for (int c = 1; c < num_classes; ++c) {
+            const float val = logits(n, c);
+            if (val > best_val) {
+                best_val = val;
+                best_cls = c;
+            }
+        }
+        preds[static_cast<size_t>(n)] = best_cls;
+    }
     return preds;
 }
 
 // ============================================================================
-// TODO 3: Fully Connected / Linear Layer
+// Fully Connected / Linear Layer: output(n, o) = bias(o) + dot(in[n], w[o])
 // ============================================================================
-// Input:  input  (N, In)
-//         weight (Out, In)  <-- PyTorch stores Linear weights transposed as (Out, In)!
-//         bias   (Out)
-// Output: output (N, Out)
-//
-// Math: For each batch item n in 0..N-1 and output neuron o in 0..Out-1:
-//         sum = bias(o) + sum_{i=0..In-1} input(n, i) * weight(o, i)
-//         output(n, o) = sum
-// Notice how clean `input(n, i)` and `weight(o, i)` are via Tensor::operator()!
 Tensor linear_cpu(const Tensor& input, const Tensor& weight, const Tensor& bias) {
     if (input.ndim() != 2 || weight.ndim() != 2 || bias.ndim() != 1) {
         throw std::invalid_argument("linear_cpu expects input(N,In), weight(Out,In), bias(Out)");
@@ -88,31 +77,35 @@ Tensor linear_cpu(const Tensor& input, const Tensor& weight, const Tensor& bias)
     }
 
     Tensor output({n_batch, out_features});
+    const float* in_base = input.data.data();
+    const float* w_base = weight.data.data();
+    const float* b_ptr = bias.data.data();
+    float* out_base = output.data.data();
 
-    // TODO 3: Implement the matrix-matrix multiply + bias addition.
-    (void)in_features;  // Remove once used
-
+    for (int n = 0; n < n_batch; ++n) {
+        const float* in_row = in_base + static_cast<size_t>(n) * static_cast<size_t>(in_features);
+        float* out_row = out_base + static_cast<size_t>(n) * static_cast<size_t>(out_features);
+        for (int o = 0; o < out_features; ++o) {
+            const float* w_row = w_base + static_cast<size_t>(o) * static_cast<size_t>(in_features);
+            float sum = b_ptr[o];
+            for (int i = 0; i < in_features; ++i) {
+                sum += in_row[i] * w_row[i];
+            }
+            out_row[o] = sum;
+        }
+    }
     return output;
 }
 
 // ============================================================================
-// TODO 4: 2D Max Pooling
+// 2D Max Pooling over NCHW tensor
 // ============================================================================
-// Input:  (N, C, H_in, W_in)
-// Output: (N, C, H_out, W_out) where H_out = (H_in - kernel_size) / stride + 1
-//
-// Math: For each (n, c, oh, ow):
-//         float max_val = -std::numeric_limits<float>::infinity();
-//         For kh in 0..kernel_size-1 and kw in 0..kernel_size-1:
-//           int ih = oh * stride + kh;
-//           int iw = ow * stride + kw;
-//           max_val = std::max(max_val, input(n, c, ih, iw));
-//         output(n, c, oh, ow) = max_val;
-// Pitfall: Never initialize `max_val = 0.0f` — if a window has negative values,
-//          0.0f would be wrong! Always start at -infinity.
 Tensor maxpool2d_cpu(const Tensor& input, int kernel_size, int stride) {
     if (input.ndim() != 4) {
         throw std::invalid_argument("maxpool2d_cpu expects a 4D (N, C, H, W) tensor");
+    }
+    if (kernel_size <= 0 || stride <= 0) {
+        throw std::invalid_argument("maxpool2d_cpu expects positive kernel_size and stride");
     }
     const int n_batch = input.dim(0);
     const int channels = input.dim(1);
@@ -120,37 +113,47 @@ Tensor maxpool2d_cpu(const Tensor& input, int kernel_size, int stride) {
     const int w_in = input.dim(3);
     const int h_out = (h_in - kernel_size) / stride + 1;
     const int w_out = (w_in - kernel_size) / stride + 1;
+    if (h_out <= 0 || w_out <= 0) {
+        throw std::invalid_argument("maxpool2d_cpu output spatial dimensions must be positive");
+    }
 
     Tensor output({n_batch, channels, h_out, w_out});
+    const float* in_base = input.data.data();
+    float* out_base = output.data.data();
+    const size_t in_plane = static_cast<size_t>(h_in) * static_cast<size_t>(w_in);
+    const size_t out_plane = static_cast<size_t>(h_out) * static_cast<size_t>(w_out);
 
-    // TODO 4: Implement 2D max pooling over (n, c, oh, ow) and (kh, kw).
-    (void)std::numeric_limits<float>::infinity();  // Remove once used
+    for (int n = 0; n < n_batch; ++n) {
+        for (int c = 0; c < channels; ++c) {
+            const size_t nc_idx =
+                static_cast<size_t>(n) * static_cast<size_t>(channels) + static_cast<size_t>(c);
+            const float* in_c = in_base + nc_idx * in_plane;
+            float* out_c = out_base + nc_idx * out_plane;
 
+            for (int oh = 0; oh < h_out; ++oh) {
+                const int ih_start = oh * stride;
+                for (int ow = 0; ow < w_out; ++ow) {
+                    const int iw_start = ow * stride;
+                    float max_val = -std::numeric_limits<float>::infinity();
+                    for (int kh = 0; kh < kernel_size; ++kh) {
+                        const float* in_row =
+                            in_c + static_cast<size_t>(ih_start + kh) * static_cast<size_t>(w_in);
+                        for (int kw = 0; kw < kernel_size; ++kw) {
+                            max_val = std::max(max_val, in_row[iw_start + kw]);
+                        }
+                    }
+                    out_c[static_cast<size_t>(oh) * static_cast<size_t>(w_out) +
+                          static_cast<size_t>(ow)] = max_val;
+                }
+            }
+        }
+    }
     return output;
 }
 
 // ============================================================================
-// TODO 5: 2D Multi-Channel Convolution (Cross-Correlation, matching PyTorch)
+// 2D Multi-Channel Convolution (Cross-Correlation matching PyTorch nn.Conv2d)
 // ============================================================================
-// Input:  input  (N, C_in, H_in, W_in)
-//         weight (C_out, C_in, K_h, K_w)
-//         bias   (C_out)
-// Output: output (N, C_out, H_out, W_out)
-//         where H_out = (H_in + 2 * padding - K_h) / stride + 1
-//
-// Math: For each (n, oc, oh, ow):
-//         float sum = bias(oc);
-//         For ic in 0..C_in-1:
-//           For kh in 0..K_h-1:
-//             For kw in 0..K_w-1:
-//               int ih = oh * stride - padding + kh;
-//               int iw = ow * stride - padding + kw;
-//               if (ih >= 0 && ih < H_in && iw >= 0 && iw < W_in) {
-//                   sum += input(n, ic, ih, iw) * weight(oc, ic, kh, kw);
-//               }
-//         output(n, oc, oh, ow) = sum;
-// Note: Zero-padding doesn't need an extra padded buffer! Skipping out-of-bounds
-//       (ih, iw) coordinates is identical to multiplying by 0.0f.
 Tensor conv2d_cpu(const Tensor& input,
                   const Tensor& weight,
                   const Tensor& bias,
@@ -158,6 +161,9 @@ Tensor conv2d_cpu(const Tensor& input,
                   int padding) {
     if (input.ndim() != 4 || weight.ndim() != 4 || bias.ndim() != 1) {
         throw std::invalid_argument("conv2d_cpu expects 4D input/weight and 1D bias");
+    }
+    if (stride <= 0 || padding < 0) {
+        throw std::invalid_argument("conv2d_cpu expects positive stride and non-negative padding");
     }
     const int n_batch = input.dim(0);
     const int c_in = input.dim(1);
@@ -173,12 +179,63 @@ Tensor conv2d_cpu(const Tensor& input,
 
     const int h_out = (h_in + 2 * padding - k_h) / stride + 1;
     const int w_out = (w_in + 2 * padding - k_w) / stride + 1;
+    if (h_out <= 0 || w_out <= 0) {
+        throw std::invalid_argument("conv2d_cpu output spatial dimensions must be positive");
+    }
+
     Tensor output({n_batch, c_out, h_out, w_out});
+    const float* in_base = input.data.data();
+    const float* w_base = weight.data.data();
+    const float* b_ptr = bias.data.data();
+    float* out_base = output.data.data();
 
-    // TODO 5: Implement multi-channel 2D convolution.
-    (void)k_h;  // Remove once used
-    (void)k_w;  // Remove once used
+    const size_t in_plane = static_cast<size_t>(h_in) * static_cast<size_t>(w_in);
+    const size_t out_plane = static_cast<size_t>(h_out) * static_cast<size_t>(w_out);
+    const size_t k_plane = static_cast<size_t>(k_h) * static_cast<size_t>(k_w);
 
+    for (int n = 0; n < n_batch; ++n) {
+        const float* in_n =
+            in_base + static_cast<size_t>(n) * static_cast<size_t>(c_in) * in_plane;
+        float* out_n =
+            out_base + static_cast<size_t>(n) * static_cast<size_t>(c_out) * out_plane;
+
+        for (int oc = 0; oc < c_out; ++oc) {
+            const float bias_val = b_ptr[oc];
+            const float* w_oc =
+                w_base + static_cast<size_t>(oc) * static_cast<size_t>(c_in) * k_plane;
+            float* out_oc = out_n + static_cast<size_t>(oc) * out_plane;
+
+            for (int oh = 0; oh < h_out; ++oh) {
+                const int ih_origin = oh * stride - padding;
+                const int kh_min = std::max(0, -ih_origin);
+                const int kh_max = std::min(k_h, h_in - ih_origin);
+
+                for (int ow = 0; ow < w_out; ++ow) {
+                    const int iw_origin = ow * stride - padding;
+                    const int kw_min = std::max(0, -iw_origin);
+                    const int kw_max = std::min(k_w, w_in - iw_origin);
+
+                    float sum = bias_val;
+                    for (int ic = 0; ic < c_in; ++ic) {
+                        const float* in_ic = in_n + static_cast<size_t>(ic) * in_plane;
+                        const float* w_ic = w_oc + static_cast<size_t>(ic) * k_plane;
+
+                        for (int kh = kh_min; kh < kh_max; ++kh) {
+                            const float* in_row =
+                                in_ic + static_cast<size_t>(ih_origin + kh) * static_cast<size_t>(w_in);
+                            const float* w_row =
+                                w_ic + static_cast<size_t>(kh) * static_cast<size_t>(k_w);
+                            for (int kw = kw_min; kw < kw_max; ++kw) {
+                                sum += in_row[iw_origin + kw] * w_row[kw];
+                            }
+                        }
+                    }
+                    out_oc[static_cast<size_t>(oh) * static_cast<size_t>(w_out) +
+                           static_cast<size_t>(ow)] = sum;
+                }
+            }
+        }
+    }
     return output;
 }
 

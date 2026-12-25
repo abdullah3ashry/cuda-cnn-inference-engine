@@ -17,8 +17,14 @@ if not exist build mkdir build
 
 cl /nologo /std:c++17 /O2 /EHsc /W4 /Iinclude src\cpu_layers.cpp src\main_cpu.cpp /Fo:build\ /Fe:build\lenet5_cpu.exe
 if %ERRORLEVEL% neq 0 (
-    echo [ERROR] Build failed with exit code %ERRORLEVEL%.
+    echo [ERROR] CPU build failed with exit code %ERRORLEVEL%.
     exit /b %ERRORLEVEL%
 )
-
 echo [OK] Built build\lenet5_cpu.exe
+
+nvcc -O3 -std=c++17 -arch=sm_120 -lineinfo -Iinclude -Xcompiler "/O2 /EHsc /W4 /wd4211" src\cpu_layers.cpp src\gpu_layers.cu src\main_cuda.cu -o build\cnn_cuda.exe
+if %ERRORLEVEL% neq 0 (
+    echo [ERROR] CUDA build failed with exit code %ERRORLEVEL%.
+    exit /b %ERRORLEVEL%
+)
+echo [OK] Built build\cnn_cuda.exe

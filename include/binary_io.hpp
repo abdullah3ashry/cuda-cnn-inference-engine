@@ -14,6 +14,7 @@ namespace cnn {
 
 constexpr uint32_t MAGIC_CNNW = 0x434E4E57U;  // "CNNW"
 constexpr uint32_t MAGIC_MNST = 0x4D4E5354U;  // "MNST"
+constexpr uint32_t MAGIC_CF10 = 0x43463130U;  // "CF10"
 
 /**
  * Loads a CNNW binary file written by scripts/train_lenet5.py
