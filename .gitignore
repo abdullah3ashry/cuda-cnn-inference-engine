@@ -1,0 +1,32 @@
+# Assignment PDF (university material)
+CIE452_Assignment_CUDA_Nsight.pdf
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C++ / CUDA / MSVC / CMake build artifacts
+build/
+out/
+*.exe
+*.obj
+*.o
+*.exp
+*.lib
+*.pdb
+*.ilk
+CMakeFiles/
+CMakeCache.txt
+
+# Generated datasets & weights (reproducible via scripts/)
+data/*.bin
+data/raw/
+weights/*.bin
+
+# Large raw Nsight profiler captures
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+*.sqlite
